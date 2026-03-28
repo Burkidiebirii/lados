@@ -1,0 +1,96 @@
+ body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #1e293b, black);
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 60px;
+    letter-spacing: 10px;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #5865F2;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px;
+    text-align: center;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+}
+.hero h1 {
+    font-size: 60px;
+    letter-spacing: 10px;
+    color: #fff;
+    text-shadow: 
+        0 0 5px #f5b24d,
+        0 0 10px #f3831a,
+        0 0 20px #f09d04,
+        0 0 40px #fac666;
+}
+.btn:hover {
+    background: #4752c4;
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+.logo {
+    width: 120px;
+    margin-bottom: 20px;
+}
+#bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+/* Mobil uyum */
+@media screen and (max-width: 768px) {
+    .cards {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+        letter-spacing: 5px;
+    }
+
+    .btn {
+        padding: 10px 20px;
+    }
+
+    section {
+        padding: 30px 20px;
+    }
+}
